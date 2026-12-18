@@ -232,7 +232,8 @@
       </div>
     </div>
 
-    <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4"></div>
+    <div id="gallery-toggle-wrap" class="mt-8 text-center"></div>
   </section>
 
   <!-- Key Milestones -->
@@ -366,6 +367,9 @@
       { src: "images/baguiati/baguiati_6.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
       { src: "images/baguiati/baguiati_7.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
       { src: "images/baguiati/baguiati_8.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+	  { src: "images/baguiati/baguiati_9.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_10.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_11.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
 
       { src: "images/behala/behala_1.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
       { src: "images/behala/behala_2.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
@@ -377,8 +381,7 @@
       { src: "images/behala/behala_8.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
       { src: "images/behala/behala_9.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
       { src: "images/behala/behala_10.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
-      // Uncomment once you rename the 11th photo in images/behala/ to behala_11.jpeg:
-      // { src: "images/behala/behala_11.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_11.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
 
       { src: "images/saltlake/saltlake_1.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
       { src: "images/saltlake/saltlake_2.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
@@ -391,7 +394,19 @@
       { src: "images/saltlake/saltlake_9.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" }
     ];
 
-    function renderGallery(filterCentre, activeBtn) {
+    let currentFilter = 'all';
+    let showAllPhotos = false;
+    const INITIAL_PHOTO_LIMIT = 6;
+
+    function toggleGalleryExpand() {
+      showAllPhotos = !showAllPhotos;
+      renderGallery(currentFilter, null, false);
+    }
+
+    function renderGallery(filterCentre, activeBtn, resetExpand = true) {
+      currentFilter = filterCentre;
+      if (resetExpand) showAllPhotos = false;
+
       if (activeBtn) {
         document.querySelectorAll('.gallery-tab').forEach(btn => {
           btn.className = 'gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:border-forest transition';
@@ -403,14 +418,28 @@
         ? GALLERY_PHOTOS
         : GALLERY_PHOTOS.filter(p => p.centre === filterCentre);
 
-      document.getElementById('gallery-grid').innerHTML = items.map(p => `
-        <div class="group relative overflow-hidden rounded-3xl aspect-[4/3] bg-stone-200 cursor-pointer shadow-sm" onclick="openLightbox('${p.src}', '${p.label}')">
-          <img src="${p.src}" alt="${p.label} - ${p.caption}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-5">
-            <span class="text-white text-xs font-semibold tracking-wide bg-white/20 backdrop-blur-md px-3 py-1 rounded-full">${p.label}</span>
+      const visibleItems = showAllPhotos ? items : items.slice(0, INITIAL_PHOTO_LIMIT);
+
+      document.getElementById('gallery-grid').innerHTML = visibleItems.map(p => `
+        <div class="group relative overflow-hidden rounded-2xl sm:rounded-3xl aspect-[4/3] bg-stone-200 cursor-pointer shadow-sm" onclick="openLightbox('${p.src}', '${p.label}')">
+          <img src="${p.src}" alt="${p.label} - ${p.caption}" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 sm:p-5">
+            <span class="text-white text-[11px] sm:text-xs font-semibold tracking-wide bg-white/20 backdrop-blur-md px-3 py-1 rounded-full">${p.label}</span>
           </div>
         </div>
       `).join('');
+
+      const toggleWrap = document.getElementById('gallery-toggle-wrap');
+      if (items.length > INITIAL_PHOTO_LIMIT) {
+        const remaining = items.length - INITIAL_PHOTO_LIMIT;
+        toggleWrap.innerHTML = `
+          <button onclick="toggleGalleryExpand()" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border border-stone-300 text-forest font-semibold text-sm hover:bg-forest hover:text-white hover:border-forest transition shadow-sm">
+            ${showAllPhotos ? 'Show Less Photos' : `Show More Photos (${remaining} more)`}
+          </button>
+        `;
+      } else {
+        toggleWrap.innerHTML = '';
+      }
     }
 
     function openLightbox(src, alt) {
