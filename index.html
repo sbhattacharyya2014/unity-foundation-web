@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unity Foundation Kolkata — Gracious Longevity &amp; Community</title>
+  <meta name="description" content="Unity Foundation Kolkata is a registered Senior Citizen Organisation with active centres in Baguiati, Behala, and Salt Lake." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'serif'],
+          },
+          colors: {
+            stonebg: '#FAF9F6',
+            forest: '#0F2E28',
+            forestlight: '#174239',
+            saffron: '#D97706',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #FAF9F6; color: #18221F; }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .glass-nav {
+      background: rgba(250, 249, 246, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-forest">
+
+  <!-- Floating Pill Navbar -->
+  <div class="fixed top-4 inset-x-0 z-50 px-4 flex justify-center">
+    <header class="glass-nav w-full max-w-5xl rounded-full border border-stone-200/80 shadow-[0_8px_30px_rgb(0,0,0,0.06)] px-4 sm:px-6 py-2.5 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <img src="images/logo_bg_removed.png" alt="Unity Foundation" class="w-9 h-9 object-contain" />
+        <span class="font-semibold text-sm sm:text-base tracking-tight text-forest">Unity Foundation</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-stone-600">
+        <a href="#about" class="hover:text-forest transition">Story</a>
+        <a href="#impact" class="hover:text-forest transition">Impact</a>
+        <a href="#gallery" class="hover:text-forest transition">Gallery</a>
+        <a href="#milestones" class="hover:text-forest transition">Milestones</a>
+      </nav>
+      <a href="#centres" class="bg-forest text-white text-xs sm:text-sm font-medium px-4 sm:px-5 py-2 rounded-full hover:bg-forestlight transition shadow-sm">
+        Join a Centre
+      </a>
+    </header>
+  </div>
+
+  <!-- Split Editorial Hero with Real Photography -->
+  <section class="pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-6 space-y-6 reveal active">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100/70 border border-amber-200 text-amber-900 text-xs font-semibold tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-amber-600"></span>
+          Registered Trust • Kolkata
+        </div>
+        <h1 class="font-serif text-5xl sm:text-6xl lg:text-[68px] leading-[1.05] text-forest tracking-tight">
+          Where elders unite for <span class="italic text-amber-700">gracious</span> longevity.
+        </h1>
+        <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-lg">
+          More than an organisation—a second family of nearly 150 senior citizens across Baguiati, Behala, and Salt Lake, living, helping, and celebrating life together.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a href="#centres" class="inline-flex items-center gap-2 bg-forest text-white font-medium px-6 py-3.5 rounded-full hover:bg-forestlight transition shadow-md text-sm">
+            Connect With Us <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#gallery" class="inline-flex items-center gap-2 bg-white border border-stone-200 text-forest font-medium px-6 py-3.5 rounded-full hover:bg-stone-50 transition text-sm">
+            Explore Gallery
+          </a>
+        </div>
+        <!-- Subtle Trust Bar -->
+        <div class="pt-6 border-t border-stone-200/80 flex flex-wrap gap-x-8 gap-y-3 text-sm">
+          <div>
+            <span class="block font-bold text-xl text-forest">~150</span>
+            <span class="text-stone-500 text-xs">Active Members</span>
+          </div>
+          <div>
+            <span class="block font-bold text-xl text-forest">3 Centres</span>
+            <span class="text-stone-500 text-xs">Baguiati, Behala &amp; Salt Lake</span>
+          </div>
+          <div>
+            <span class="block font-bold text-xl text-forest">DARPAN</span>
+            <span class="text-stone-500 text-xs">Accredited Trust</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Visual Collage -->
+      <div class="lg:col-span-6 relative reveal active">
+        <div class="grid grid-cols-12 gap-3 sm:gap-4">
+          <div class="col-span-7 overflow-hidden rounded-3xl aspect-[4/5] bg-stone-200 shadow-lg">
+            <img src="images/common/common_independence_day_2.jpeg" alt="Unity Foundation Members Together" class="w-full h-full object-cover hover:scale-105 transition duration-700" />
+          </div>
+          <div class="col-span-5 flex flex-col gap-3 sm:gap-4 pt-6 sm:pt-10">
+            <div class="overflow-hidden rounded-3xl aspect-square bg-stone-200 shadow-md">
+              <img src="images/baguiati/baguiati_1.jpeg" alt="Baguiati Centre" class="w-full h-full object-cover hover:scale-105 transition duration-700" />
+            </div>
+            <div class="rounded-3xl bg-forest text-white p-5 flex flex-col justify-between shadow-md flex-1">
+              <i data-lucide="heart-handshake" class="w-6 h-6 text-amber-400"></i>
+              <p class="font-serif text-xl sm:text-2xl leading-snug mt-3">
+                “Together we are stronger.”
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Philosophy Strip -->
+  <section id="about" class="py-16 sm:py-24 px-4 sm:px-6 bg-forest text-stone-100 rounded-[2.5rem] mx-2 sm:mx-6 my-4 reveal">
+    <div class="max-w-5xl mx-auto text-center space-y-6">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">Our Philosophy</p>
+      <h2 class="font-serif text-3xl sm:text-5xl leading-tight text-white max-w-3xl mx-auto">
+        To live together, to help together, and to enjoy life together.
+      </h2>
+      <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+        Unity Foundation Kolkata brings seniors together for companionship, purpose, and joy—replacing isolation with laughter, cultural adda, wellness, and meaningful service to society.
+      </p>
+      <p class="text-xs sm:text-sm text-amber-300/90 pt-2">
+        Membership is open across Kolkata. Reach out to your nearest centre coordinator for exact membership details and schedules.
+      </p>
+    </div>
+  </section>
+
+  <!-- Bento Grid: What We Do -->
+  <section id="impact" class="py-20 sm:py-28 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-700 mb-2">What We Do</p>
+        <h2 class="font-serif text-4xl sm:text-5xl text-forest">Serving &amp; celebrating together</h2>
+      </div>
+      <p class="text-stone-500 text-sm max-w-xs">Community outreach paired with joyful everyday companionship across our three centres.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4 sm:gap-5 reveal">
+      <!-- Featured Large Card -->
+      <div class="md:col-span-2 rounded-3xl bg-white border border-stone-200/80 p-8 sm:p-10 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center mb-6">
+          <i data-lucide="package-open" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold text-forest mb-2">Serving the Needy</h3>
+          <p class="text-stone-600 leading-relaxed max-w-xl">
+            We regularly distribute ration, clothes, and daily essentials to underprivileged families in our neighbourhoods so no one goes hungry or feels forgotten.
+          </p>
+        </div>
+      </div>
+
+      <!-- Standard Card -->
+      <div class="rounded-3xl bg-white border border-stone-200/80 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-6">
+          <i data-lucide="book-open" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-forest mb-2">Helping Children Study</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">Providing study materials to underprivileged children so every child gets a fair chance to learn and dream big.</p>
+        </div>
+      </div>
+
+      <!-- Standard Card -->
+      <div class="rounded-3xl bg-white border border-stone-200/80 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-800 flex items-center justify-center mb-6">
+          <i data-lucide="music" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-forest mb-2">Joy &amp; Togetherness</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">Adda, songs, games, cultural programmes, birthdays, and celebrations that keep spirits bright.</p>
+        </div>
+      </div>
+
+      <!-- Standard Card -->
+      <div class="rounded-3xl bg-white border border-stone-200/80 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center mb-6">
+          <i data-lucide="stethoscope" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-forest mb-2">Health &amp; Support Camps</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">Eye check-ups, medical camps, yoga sessions, and wheelchair &amp; walker distribution drives.</p>
+        </div>
+      </div>
+
+      <!-- Standard Card -->
+      <div class="rounded-3xl bg-amber-50 border border-amber-200/70 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-2xl bg-amber-200/70 text-amber-900 flex items-center justify-center mb-6">
+          <i data-lucide="compass" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-forest mb-2">Picnics &amp; Group Tours</h3>
+          <p class="text-stone-700 text-sm leading-relaxed">Day outings and 2–3 day trips outside Kolkata to enjoy nature and make lasting memories together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modern Photo Gallery -->
+  <section id="gallery" class="py-16 sm:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-700 mb-2">Gallery</p>
+        <h2 class="font-serif text-4xl sm:text-5xl text-forest">Moments &amp; memories</h2>
+      </div>
+      <!-- Minimal Filter Pills -->
+      <div class="flex flex-wrap gap-2">
+        <button onclick="renderGallery('all', this)" class="gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-forest text-white transition">All</button>
+        <button onclick="renderGallery('common', this)" class="gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:border-forest transition">Common</button>
+        <button onclick="renderGallery('baguiati', this)" class="gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:border-forest transition">Baguiati</button>
+        <button onclick="renderGallery('behala', this)" class="gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:border-forest transition">Behala</button>
+        <button onclick="renderGallery('saltlake', this)" class="gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:border-forest transition">Salt Lake</button>
+      </div>
+    </div>
+
+    <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  </section>
+
+  <!-- Key Milestones -->
+  <section id="milestones" class="py-16 sm:py-20 px-4 sm:px-6 max-w-6xl mx-auto border-t border-stone-200/80 reveal">
+    <div class="grid md:grid-cols-3 gap-8">
+      <div>
+        <span class="font-serif text-4xl text-amber-700">01</span>
+        <h3 class="text-lg font-bold text-forest mt-2 mb-1">Registered Trust</h3>
+        <p class="text-sm text-stone-600 leading-relaxed">Officially registered under The Indian Trusts Act, 1882 with active NGO DARPAN accreditation.</p>
+      </div>
+      <div>
+        <span class="font-serif text-4xl text-amber-700">02</span>
+        <h3 class="text-lg font-bold text-forest mt-2 mb-1">3 Active Kolkata Centres</h3>
+        <p class="text-sm text-stone-600 leading-relaxed">Uniting nearly 150 senior citizen members across Baguiati, Behala, and Salt Lake.</p>
+      </div>
+      <div>
+        <span class="font-serif text-4xl text-amber-700">03</span>
+        <h3 class="text-lg font-bold text-forest mt-2 mb-1">Growing Vision</h3>
+        <p class="text-sm text-stone-600 leading-relaxed">Building toward expanded elderly support systems, medical drives, and child education aid.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Centres & Contacts -->
+  <section id="centres" class="py-20 sm:py-28 px-4 sm:px-6 max-w-6xl mx-auto reveal">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-700 mb-2">Get In Touch</p>
+      <h2 class="font-serif text-4xl sm:text-5xl text-forest mb-3">Our active centres</h2>
+      <p class="text-stone-600 text-sm sm:text-base">Connect with your nearest centre coordinator on phone or WhatsApp for membership details and gathering schedules.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-5">
+      <!-- Baguiati -->
+      <div class="rounded-3xl bg-white border border-stone-200/80 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-widest text-amber-700">North Kolkata</span>
+          <h3 class="font-serif text-3xl text-forest mt-1">Baguiati</h3>
+          <p class="text-stone-600 text-sm mt-1 mb-6">Maitreyee Mukherjee</p>
+        </div>
+        <div class="space-y-2.5">
+          <a href="tel:+919038508461" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-full border border-stone-200 text-forest font-semibold text-sm hover:bg-stone-50 transition">
+            <i data-lucide="phone" class="w-4 h-4"></i> 90385 08461
+          </a>
+          <a href="https://wa.me/919038508461" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-full bg-forest text-white font-semibold text-sm hover:bg-forestlight transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Behala -->
+      <div class="rounded-3xl bg-white border border-stone-200/80 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-widest text-amber-700">South Kolkata</span>
+          <h3 class="font-serif text-3xl text-forest mt-1">Behala</h3>
+          <p class="text-stone-600 text-sm mt-1 mb-6">Kallol Banerjee</p>
+        </div>
+        <div class="space-y-2.5">
+          <a href="tel:+919073595817" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-full border border-stone-200 text-forest font-semibold text-sm hover:bg-stone-50 transition">
+            <i data-lucide="phone" class="w-4 h-4"></i> +91 90735 95817
+          </a>
+          <a href="https://wa.me/919073595817" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-full bg-forest text-white font-semibold text-sm hover:bg-forestlight transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Salt Lake -->
+      <div class="rounded-3xl bg-white border border-stone-200/80 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-widest text-amber-700">East Kolkata</span>
+          <h3 class="font-serif text-3xl text-forest mt-1">Salt Lake</h3>
+          <p class="text-stone-600 text-sm mt-1 mb-6">Ruma Sengupta</p>
+        </div>
+        <div class="space-y-2.5">
+          <a href="tel:+918777893182" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-full border border-stone-200 text-forest font-semibold text-sm hover:bg-stone-50 transition">
+            <i data-lucide="phone" class="w-4 h-4"></i> +91 87778 93182
+          </a>
+          <a href="https://wa.me/918777893182" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-full bg-forest text-white font-semibold text-sm hover:bg-forestlight transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Footer -->
+  <footer class="bg-forest text-stone-300 pt-16 pb-10 px-4 sm:px-6 rounded-t-[2.5rem] mx-2 sm:mx-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 pb-10 border-b border-white/10">
+      <div class="flex items-start gap-4">
+        <img src="images/logo_bg_removed.png" alt="Unity Foundation Logo" class="w-12 h-12 object-contain bg-white rounded-full p-1 shrink-0" />
+        <div>
+          <h3 class="font-serif text-2xl text-white">Unity Foundation Kolkata</h3>
+          <p class="text-stone-400 text-sm leading-relaxed mt-1">
+            CA-6/7A, Deshbandhu Nagar, P.O-Baguiati, North 24 Parganas, Kolkata, West Bengal – 700059
+          </p>
+          <a href="mailto:unityfoundation.kolkata26@gmail.com" class="inline-block text-amber-400 text-sm mt-2 hover:underline">
+            unityfoundation.kolkata26@gmail.com
+          </a>
+        </div>
+      </div>
+      <div class="md:text-right text-sm text-stone-400 space-y-1.5">
+        <p><span class="text-stone-200 font-medium">DARPAN ID:</span> WB/2026/1261361</p>
+        <p><span class="text-stone-200 font-medium">Trust Reg. No.:</span> 160600165 (Indian Trusts Act, 1882)</p>
+        <p><span class="text-stone-200 font-medium">PAN:</span> AABTU6930C</p>
+        <p><span class="text-stone-200 font-medium">Incorporated:</span> 01-09-2026</p>
+      </div>
+    </div>
+    <p class="text-center text-xs text-stone-500 pt-6">© 2026 Unity Foundation Kolkata. Together we are stronger.</p>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="this.classList.add('hidden')">
+    <button class="absolute top-5 right-6 text-white/80 hover:text-white text-3xl leading-none" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="" alt="" class="max-h-[88vh] max-w-[92vw] rounded-2xl shadow-2xl" />
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    lucide.createIcons();
+
+    // Easy Photo List: Add 1 line here whenever you drop a new photo into a folder
+    const GALLERY_PHOTOS = [
+      { src: "images/common/common_independence_day_1.jpeg", centre: "common", label: "All Centres", caption: "Independence Day" },
+      { src: "images/common/common_independence_day_2.jpeg", centre: "common", label: "All Centres", caption: "Independence Day" },
+
+      { src: "images/baguiati/baguiati_1.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_2.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_3.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_4.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_5.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_6.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_7.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+      { src: "images/baguiati/baguiati_8.jpeg", centre: "baguiati", label: "Baguiati", caption: "Community Moment" },
+
+      { src: "images/behala/behala_1.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_2.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_3.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_4.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_5.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_6.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_7.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_8.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_9.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      { src: "images/behala/behala_10.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+      // Uncomment once you rename the 11th photo in images/behala/ to behala_11.jpeg:
+      // { src: "images/behala/behala_11.jpeg", centre: "behala", label: "Behala", caption: "Community Moment" },
+
+      { src: "images/saltlake/saltlake_1.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_2.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_3.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_4.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_5.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_6.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_7.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_8.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" },
+      { src: "images/saltlake/saltlake_9.jpeg", centre: "saltlake", label: "Salt Lake", caption: "Community Moment" }
+    ];
+
+    function renderGallery(filterCentre, activeBtn) {
+      if (activeBtn) {
+        document.querySelectorAll('.gallery-tab').forEach(btn => {
+          btn.className = 'gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-white border border-stone-200 text-stone-700 hover:border-forest transition';
+        });
+        activeBtn.className = 'gallery-tab px-4 py-2 rounded-full text-xs font-semibold bg-forest text-white transition';
+      }
+
+      const items = filterCentre === 'all'
+        ? GALLERY_PHOTOS
+        : GALLERY_PHOTOS.filter(p => p.centre === filterCentre);
+
+      document.getElementById('gallery-grid').innerHTML = items.map(p => `
+        <div class="group relative overflow-hidden rounded-3xl aspect-[4/3] bg-stone-200 cursor-pointer shadow-sm" onclick="openLightbox('${p.src}', '${p.label}')">
+          <img src="${p.src}" alt="${p.label} - ${p.caption}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-5">
+            <span class="text-white text-xs font-semibold tracking-wide bg-white/20 backdrop-blur-md px-3 py-1 rounded-full">${p.label}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openLightbox(src, alt) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-img').alt = alt;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+
+    // Subtle Scroll Reveal Animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('active');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    renderGallery('all');
+  </script>
+</body>
+</html>
